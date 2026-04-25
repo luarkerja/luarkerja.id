@@ -1,0 +1,38 @@
+{
+  "nav": {
+    "work": "Karya",
+    "services": "Layanan",
+    "approach": "Pendekatan",
+    "writing": "Tulisan",
+    "getInTouch": "Hubungi kami",
+    "resources": "SUMBER DAYA",
+    "twitter": "Twitter / X",
+    "linkedin": "LinkedIn",
+    "terms": "Syarat & Ketentuan"
+  },
+  "home": {
+    "heroText": "Konsultan IT membangun produk, antarmuka, dan sistem cerdas untuk bisnis Anda.",
+    "ctaButton": "Mari bekerja sama"
+  },
+  "pages": {
+    "workTitle": "Karya Kami",
+    "servicesTitle": "Layanan Kami",
+    "approachTitle": "Pendekatan Kami",
+    "writingTitle": "Tulisan",
+    "contactTitle": "Hubungi Kami",
+    "placeholder": "Konten akan segera hadir."
+  },
+  "footer": {
+    "theGood": "Yang Baik",
+    "home": "Beranda",
+    "manifesto": "Manifesto",
+    "research": "Riset",
+    "careers": "Karir",
+    "theBoring": "Yang Membosankan",
+    "termsOfUse": "Syarat Penggunaan",
+    "playByTheRules": "Aturan Main",
+    "theCool": "Yang Keren",
+    "x": "X",
+    "instagram": "Instagram"
+  }
+}

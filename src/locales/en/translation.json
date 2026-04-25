@@ -1,0 +1,38 @@
+{
+  "nav": {
+    "work": "Work",
+    "services": "Services",
+    "approach": "Approach",
+    "writing": "Writing",
+    "getInTouch": "Get in touch",
+    "resources": "RESOURCES",
+    "twitter": "Twitter / X",
+    "linkedin": "LinkedIn",
+    "terms": "Terms of Service"
+  },
+  "home": {
+    "heroText": "IT consultant building products, interfaces, and intelligent systems for your business.",
+    "ctaButton": "Let's work together"
+  },
+  "pages": {
+    "workTitle": "Our Work",
+    "servicesTitle": "Our Services",
+    "approachTitle": "Our Approach",
+    "writingTitle": "Writing",
+    "contactTitle": "Get In Touch",
+    "placeholder": "Content coming soon."
+  },
+  "footer": {
+    "theGood": "The Good",
+    "home": "Home",
+    "manifesto": "Manifesto",
+    "research": "Research",
+    "careers": "Careers",
+    "theBoring": "The Boring",
+    "termsOfUse": "Terms of Use",
+    "playByTheRules": "Play by the Rules",
+    "theCool": "The Cool",
+    "x": "X",
+    "instagram": "Instagram"
+  }
+}
